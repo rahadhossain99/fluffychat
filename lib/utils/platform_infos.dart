@@ -62,6 +62,7 @@ abstract class PlatformInfos {
     if (!context.mounted) return;
     showAboutDialog(
       context: context,
+     applicationName: 'Nebula Chat', applicationLegalese: 'Maintainer: Rahat Hossain (রাহাত হোসেন)\nOriginal FluffyChat © Christian Kußowski & Contributors (AGPL-3.0-or-later)',
       children: [
         Text(l10n.versionWithNumber(version)),
         TextButton.icon(
