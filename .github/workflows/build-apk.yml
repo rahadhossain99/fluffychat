@@ -48,6 +48,7 @@ jobs:
       - name: Generate release keystore
         run: |
           keytool -genkey -v \
+            -storetype JKS \
             -keystore android/app/dummy.keystore \
             -alias dummyAlias \
             -keyalg RSA \
